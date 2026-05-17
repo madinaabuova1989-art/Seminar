@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Өңірлік семинарға шақыру</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #e0f2fe;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .phone-wrapper {
+            width: 100%;
+            max-width: 460px;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(30, 58, 138, 0.15);
+            overflow: hidden;
+            border: 3px solid #1e40af;
+            margin-bottom: 20px;
+        }
+
+        .page-one {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #0284c7;
+        }
+
+        .inst-title {
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 1.6;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            opacity: 0.95;
+        }
+
+        .blue-divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #38bdf8, transparent);
+            margin: 20px auto;
+            width: 80%;
+        }
+
+        .invitation-badge {
+            background-color: #0284c7;
+            color: #ffffff;
+            display: inline-block;
+            padding: 8px 25px;
+            font-weight: 900;
+            font-size: 15px;
+            border-radius: 4px;
+            margin-top: 10px;
+            text-transform: uppercase;
+            border: 1px solid #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .main-topic {
+            font-size: 23px;
+            font-weight: 900;
+            color: #ffffff;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            margin: 30px 0 20px 0;
+            line-height: 1.4;
+        }
+
+        .date-box {
+            background-color: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 12px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-weight: 800;
+            font-size: 15px;
+            color: #ffffff;
+            margin-top: 10px;
+        }
+
+        .page-two {
+            padding: 25px 15px;
+            background-color: #ffffff;
+        }
+
+        .section-header {
+            font-size: 17px;
+            font-weight: 900;
+            color: #1e40af;
+            text-align: center;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .purpose-box {
+            background-color: #f0f9ff;
+            border: 1px solid #bae6fd;
+            border-left: 5px solid #1e40af;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        .purpose-heading {
+            font-weight: 900;
+            color: #1e40af;
+            font-size: 13px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .purpose-txt {
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: #1e293b;
+        }
+
+        .intro-section {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 5px solid #64748b;
+            border-radius: 4px;
+            padding: 12px;
+            font-size: 13.5px;
+            color: #334155;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .school-blue-shape {
+            background-color: #f0f9ff;
+            border: 3px solid #1e40af;
+            border-radius: 35px;
+            margin: 25px 5px 15px 5px;
+            padding: 16px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(30, 64, 175, 0.08);
+        }
+
+        .school-blue-shape h2 {
+            font-size: 15px;
+            font-weight: 900;
+            color: #1e40af;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .row-container {
+            display: flex;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 14px 5px;
+            align-items: flex-start;
+        }
+
+        .row-container:last-child {
+            border-bottom: none;
+        }
+
+        .cell-time {
+            flex: 0 0 100px;
+            background-color: #1e40af;
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 12px;
+            padding: 5px 4px;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .cell-text {
+            flex: 1;
+            padding-left: 15px;
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: #1e293b;
+            white-space: pre-wrap;
+        }
+
+        .meta-text {
+            font-size: 13px;
+            font-weight: 800;
+            color: #0284c7;
+            margin: 20px 5px 5px 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Тікелей сілтемемен ашу батырмасы */
+        .btn-link {
+            display: block;
+            width: 85%;
+            background-color: #0284c7;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            border-radius: 30px;
+            font-weight: 800;
+            text-decoration: none;
+            margin: 30px auto 10px auto;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="phone-wrapper">
+        
+        <!-- 📄 БІРІНШІ БЕТ -->
+        <div class="page-one">
+            <div class="inst-title">
+                "Жетісу облысы білім басқармасының Талдықорған қаласы бойынша білім бөлімі" ММ<br>
+                "№7 бөбекжай-бақшасы" МКҚК
+            </div>
+            
+            <div class="blue-divider"></div>
+            
+            <div class="invitation-badge">Өңірлік семинарға шақыру</div>
+            
+            <div class="main-topic">«Ерте жастан еңбекке және кәсіпке баулу»</div>
+            
+            <div class="date-box">📅 Өтетін күні: 19.05.2026 ж</div>
+        </div>
+
+        <!-- 📄 ЕКІНШІ БЕТ -->
+        <div class="page-two">
+            
+            <div class="section-header">Семинар бағдарламасы</div>
+
+            <div class="purpose-box">
+                <div class="purpose-heading">Мақсаты:</div>
+                <div class="purpose-txt">Мектеп жасына дейінгі балаларды еңбекке және кәсіпке үйрете отырып, танымдық үрдістерді дамыту.</div>
+            </div>
+
+            <div class="intro-section">
+                <b>Кіріспе:</b><br>
+                Тіркелу уақыты: 09:30 басталады<br>
+                Ой сергіту ойындары
+            </div>
+
+            <!-- 🌀 1. АДАЛ АЗАМАТ БОЛУ -->
+            <div class="school-blue-shape">
+                <h2>«Адал азамат болу, адал еңбектен басталады»</h2>
+            </div>
+
+            <div class="row-container">
+                <div class="cell-time">10:00-10:15</div>
+                <div class="cell-text">1.«Мамандықтың бәрі жақсы» <br>Би -мюзикол музыка жетекшісі:А.Махаманова<br>2.«Болашақтағы мамандықтар» <br>Мульт-инсайт -меңгеруші:Г.Тұлымшқова (баяндама)</div>
+            </div>
+
+            <div class="meta-text">Жобалық меморандум</div>
+
+            <!-- 🌀 2. КӘСИБИ ШЕБЕРЛЕР СӨЙЛЕЙДІ -->
+            <div class="school-blue-shape">
+                <h2>«Кәсіби шеберлер сөйлейді»</h2>
+            </div>
+
+            <div class="row-container">
+                <div class="cell-time">10:15-11:00</div>
+                <div class="cell-text">1.Темірбек Жүргенов атындағы өнер академиясы «Зергер бала» жобасы серіктесі: ҚР еңбек сіңірген қайраткері, профессор Даубаев Естай Серікбайұлы. <br>2. ЛТД « Көгер» «Балапандар мекені» жобасы серіктесі:директор Иванова Светлана Петровна. <br>3.М. Тынышбайұлы атындағы тарихи-өлкетану музейі «Эко –Туризм» жобасы серіктесі.</div>
+            </div>
+
+            <!-- 🌀 3. КІШКЕНТАЙ ҚОЛ — ҮЛКЕН ЕҢБЕК -->
+            <div class="school-blue-shape">
+                <h2>«Кішкентай қол-үлкен еңбек»</h2>
+            </div>
+
+            <div class="row-container">
+                <div class="cell-time">11:00-11:20</div>
+                <div class="cell-text"><b>Пилоттық жобалар локациясы</b><br>«Зергер бала» Республикалық жоба мектепалды «Көркемай» тобы- жетекшісі Төркінбекова Г.К. <br>«Балапандар мекен» Республикалық жоба ересек« Жұлдыз» тобы- жетекшісі Чепелева И.В<br>«ЭКО-Туризм» мектепалды «Солнышко» тобы жетекшісі: Ракишова А.М</div>
+            </div>
+
+            <!-- 🌀 4. ДЕМ МЕН ДӘМ СӘТІ -->
+            <div class="school-blue-shape">
+                <h2>«Дем мен дәм сәті» сергіту- үзіліс ( фойе)</h2>
+            </div>
+
+            <div class="row-container">
+                <div class="cell-time">11:20-11:40</div>
+                <div class="cell-text">сергіту- үзіліс ( фойе)</div>
+            </div>
+
+            <div class="meta-text">Жоба нәтижелері 11:40-12:00</div>
+
+            <div class="row-container">
+                <div class="cell-time">11:40-12:00</div>
+                <div class="cell-text">«Анама сыйлаймын»- аналар дефилесі « Зергер бала» жобасы<br>«Алтын дән» биі –«Эко туризм» жобасы<br>«Үлпілдек» биі – « Балапандар мекені» жобасы</div>
+            </div>
+
+            <!-- 🌀 5. ЕҢБЕК БӘРІН ЖЕҢБЕК -->
+            <div class="school-blue-shape">
+                <h2>«Еңбек бәрін жеңбек»</h2>
+            </div>
+
+            <div class="row-container">
+                <div class="cell-time">12:20-12:30</div>
+                <div class="cell-text">1. «Ойын ойнап ән салмай – өсер бала болама» таныстырылым, ересек «Балапан» тобының тәрбиешісі Нұрбаева А.Б.<br><br>2. «Шынығайық сау болайық» жазғы сауықтыру шаралары таныстырылым, ересек «Күншуақ» тобының тәрбиешісі Аязбай А.Ж.<br><br>3. «Сказочная акустика» таныстырылым- музыка жетекшісі: Есмаханова Г.А.<br><br>4. «Біз мектепке барамыз, біз оқушы боламыз» таныстырылым мектепалды «Гүлдер» тобының тәрбиешісі Абылкасымова Л.С.<br><br>5. «Мектепке дейінгі білім беру ұйымдарында қазақ ұлттық ұрмалы және сілкілемелі-шулы аспаптарын қолдану тиімділігі» таныстырылым- музыка жетекшісі:Иманалиева Л.М.<br><br>6. «Авторлық бағдарлама құру, жоспар мен идеядан басталады» балабақша әдіскері Бекбергенова С.С.</div>
+            </div>
+
+            <!-- 🌀 6. ҚОРЫТЫНДЫ РЕФЛЕКСИЯ -->
+            <div class="school-blue-shape" style="background-color: #1e40af; border-color: #0284c7;">
+                <h2 style="color: #ffffff;">Қорытынды рефлексия</h2>
+                <div style="font-size: 13.5px; font-weight: 700; color: #e0f2fe; margin-top: 6px;">
+                    12:30-12.40<br>
+                    Түйінді ойлар мен тұжырымдар
+                </div>
+            </div>
+
+            <!-- Тікелей құжатты немесе сілтемені ашу батырмасы -->
+            <a href="https://your-link-here.com" class="btn-link" target="_blank">🔗 Бағдарламаны толық ашып көру</a>
+
+        </div>
+    </div>
+
+</body>
+</html>
